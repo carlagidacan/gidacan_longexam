@@ -97,7 +97,7 @@ class _ItemDetailScreenState extends State<ItemDetailScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Hero image section with full contain fit and dynamic height
+            
             Hero(
               tag: 'item-image-${_currentItem.aid}',
               child: LayoutBuilder(
